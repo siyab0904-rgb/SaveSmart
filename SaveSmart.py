@@ -2,6 +2,10 @@ from flask import Flask, request, redirect, render_template_string
 import csv, os
 
 app = Flask(__name__)
+@app.route('/google7280441178433040.html')
+def google_verification():
+    from flask import send_from_directory
+    return send_from_directory(app.root_path, 'google7280441178433040.html')
 FILE = "expenses.csv"
 expenses = []
 pocket_money = 1000.0
