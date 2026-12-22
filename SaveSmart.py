@@ -54,6 +54,22 @@ button{background:#32865b;color:white;border:0;font-weight:bold}.money{font-size
 <input name="budget" type="number" min="0" placeholder="Spending budget" required>
 <button type="submit">Update settings</button></form></section>
 </main></body></html>
+</main></body></html>
+
+<section class="card">
+<h2>Meet Our Founding Team 🌟</h2>
+<p><strong>Main Founder: Siya Bisht</strong></p>
+<h3>Team Members</h3>
+<ol>
+<li>Siya Bisht</li>
+<li>Unnati</li>
+<li>Naman</li>
+<li>Hetansh</li>
+<li>Harpreet</li>
+</ol>
+<p>An idea created by students, designed to make money management smarter.</p>
+</section>
+</main></body></html>
 """
 
 @app.route("/")
