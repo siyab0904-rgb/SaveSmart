@@ -61,14 +61,12 @@ button{background:#32865b;color:white;border:0;font-weight:bold}.money{font-size
 </main></body></html>
 <section class="card">
 <h2>Meet Our Founding Team 🌟</h2>
-<p><strong>Main Founder: Siya Bisht</strong></p>
-<h3>Team Members</h3>
 <ol>
+<li>Unnati Bhatt</li>
+<li>Naman Mehta</li>
+<li>Harpreet Kaur</li>
+<li>Hetansh Joshi</li>
 <li>Siya Bisht</li>
-<li>Unnati</li>
-<li>Naman</li>
-<li>Hetansh</li>
-<li>Harpreet</li>
 </ol>
 <p>An idea created by students, designed to make money management smarter.</p>
 </section>
