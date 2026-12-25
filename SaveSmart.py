@@ -59,7 +59,6 @@ button{background:#32865b;color:white;border:0;font-weight:bold}.money{font-size
 <button type="submit">Update settings</button></form></section>
 </main></body></html>
 </main></body></html>
-
 <section class="card">
 <h2>Meet Our Founding Team 🌟</h2>
 <p><strong>Main Founder: Siya Bisht</strong></p>
@@ -75,6 +74,7 @@ button{background:#32865b;color:white;border:0;font-weight:bold}.money{font-size
 </section>
 </main></body></html>
 """
+
 
 @app.route("/")
 def home():
